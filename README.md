@@ -59,7 +59,7 @@ nobel-prize-analysis/
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/nobel-prize-analysis.git
+git clone https://github.com/<XalidHuseynov>/nobel-prize-analysis.git
 cd nobel-prize-analysis
 
 python -m venv .venv
